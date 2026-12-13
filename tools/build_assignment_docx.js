@@ -38,10 +38,10 @@ const doc = new Document({
     properties: { page: { margin: { top: 1000, bottom: 900, left: 1134, right: 1134, header: 400 } }, bidi: true },
     headers: { default: new Header({ children: [new Paragraph({ bidirectional: true, alignment: AlignmentType.END, spacing: { after: 0 },
       children: [new ImageRun({ type: 'png', data: LOGO, transformation: { width: 60, height: 60 } })] })] }) },
-    footers: { default: new Footer({ children: [para([run('עבודה במדעים – כיתה ט׳', { size: 18, color: MUTED })], { align: AlignmentType.CENTER, after: 0 })] }) },
+    footers: { default: new Footer({ children: [para([run('עבודה במדעים – כיתה י׳2', { size: 18, color: MUTED })], { align: AlignmentType.CENTER, after: 0 })] }) },
     children: [
       // פתיחה
-      para([run('עבודה במדעים – כיתה ט׳', { color: MUTED })], { after: 40 }),
+      para([run('עבודה במדעים – כיתה י׳2', { color: MUTED })], { after: 40 }),
       para([run('האם בני האדם יכולים להרוס את כדור הארץ?', { bold: true, size: 36 })], { after: 240 }),
       body('בני האדם משפיעים על הסביבה בדרכים רבות. חלק מהפעולות שלנו גורמות לזיהום ולפגיעה בצמחים, בבעלי חיים ובבני אדם.'),
       body('בעבודה זו תבדקו כיצד בני האדם פוגעים בסביבה, כיצד אפשר לתקן נזקים ומה אפשר ללמוד מכך.'),
